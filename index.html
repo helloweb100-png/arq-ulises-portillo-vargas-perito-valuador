@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perito Valuador en Cd. Altamirano, Guerrero | Arq. Ulises Portillo</title>
+<meta name="description" content="Perito valuador en Ciudad Altamirano, Gro. Peritajes notariales, catastrales, fiscales, de compraventa y de sucesiones testamentarias. Cotiza por WhatsApp.">
+<meta name="theme-color" content="#10243F">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Perito Valuador en Cd. Altamirano, Guerrero | Arq. Ulises Portillo">
+<meta property="og:description" content="Peritajes notariales, catastrales, fiscales, de compraventa y de sucesiones. Dictámenes claros, medidos y firmados.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1200&auto=format&fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Manrope:wght@400;500;600;700;800&display=swap">
+<script>
+/* Estado inicial: solo con JS se aplican los estados "ocultos" de las animaciones. Si script.js no arranca, se retiran. */
+document.documentElement.classList.add('js');
+setTimeout(function(){ if(!window.__ok){ document.documentElement.classList.remove('js'); } }, 6000);
+</script>
+<link rel="stylesheet" href="styles.css">
+<noscript><style>#cargador{display:none!important}</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Arq. Ulises Portillo Vargas · Perito Valuador",
+  "description": "Arquitecto y perito valuador en Ciudad Altamirano, Guerrero. Peritajes notariales, catastrales, fiscales, de compraventa y de sucesiones testamentarias.",
+  "telephone": "+52 767 110 6833",
+  "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1200&auto=format&fit=crop",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "J. L. Lugo 206, Col. Centro Poniente",
+    "addressLocality": "Ciudad Altamirano",
+    "addressRegion": "Guerrero",
+    "addressCountry": "MX"
+  },
+  "areaServed": "Ciudad Altamirano, Guerrero",
+  "knowsAbout": ["Peritaje notarial", "Peritaje catastral", "Peritaje fiscal", "Peritaje de compraventa", "Peritaje de sucesiones testamentarias"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"¿Qué es un peritaje valuatorio?","acceptedAnswer":{"@type":"Answer","text":"Es un estudio técnico, hecho por un perito, que determina el valor de un inmueble con método, mediciones y sustento, y que se entrega como un dictamen firmado."} },
+    {"@type":"Question","name":"¿Para qué sirve un peritaje notarial, catastral o fiscal?","acceptedAnswer":{"@type":"Answer","text":"El notarial respalda técnicamente una escrituración; el catastral describe y mide el predio para registrarlo, actualizarlo o aclararlo ante catastro; el fiscal sustenta el valor del inmueble para trámites y obligaciones fiscales."} },
+    {"@type":"Question","name":"¿Qué necesito para solicitarlo?","acceptedAnswer":{"@type":"Answer","text":"Basta con decir dónde está el inmueble, para qué lo usas y para qué trámite necesitas el peritaje. El perito te dirá qué documentos adicionales requiere."} },
+    {"@type":"Question","name":"¿Cuánto cuesta?","acceptedAnswer":{"@type":"Answer","text":"Depende del inmueble y del tipo de peritaje: escríbele por WhatsApp y te cotiza."} },
+    {"@type":"Question","name":"¿Dónde está el despacho?","acceptedAnswer":{"@type":"Answer","text":"En J. L. Lugo 206, Col. Centro Poniente, Ciudad Altamirano, Guerrero."} }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- ============ CARGADOR «LEVANTAMIENTO» ============ -->
+<div id="cargador" role="status" aria-live="polite" aria-label="Cargando el sitio">
+  <div class="mitad arriba"></div>
+  <div class="mitad abajo"></div>
+  <div class="centro">
+    <svg class="carga-logo" viewBox="0 0 64 64" width="96" height="96" aria-hidden="true">
+      <g fill="none" stroke="#E3A765" stroke-width="3" stroke-linecap="square">
+        <path pathLength="1" d="M6 18V6h12"/><path pathLength="1" d="M46 6h12v12"/><path pathLength="1" d="M58 46v12H46"/><path pathLength="1" d="M18 58H6V46"/>
+      </g>
+      <text x="32" y="42" text-anchor="middle" font-family="'Instrument Serif',Georgia,serif" font-weight="700" font-size="25" fill="#fff">UP</text>
+      <path d="M41 15h7v7z" fill="#E3A765"/>
+    </svg>
+    <div class="regla-carga" aria-hidden="true"><i id="cargaBarra"></i></div>
+    <p class="mono carga-n">Midiendo… <b id="cargaN">000</b>%</p>
+    <p class="mono carga-pie">Arq. Ulises Portillo Vargas · Perito valuador</p>
+  </div>
+</div>
+
+<div class="progreso" aria-hidden="true"><i id="progBarra"></i></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="rail" id="rail" aria-hidden="true"><span class="rail-n mono"><b id="railN">01</b> / 12</span></div>
+
+<!-- ============ CABECERA ============ -->
+<header class="cab" id="cab">
+  <a class="marca" href="#inicio" aria-label="Arq. Portillo Vargas, ir al inicio">
+    <img src="assets/logo.svg" width="40" height="40" alt="Monograma UP del Arq. Ulises Portillo Vargas">
+    <span>Arq. Portillo Vargas</span>
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#servicios">Servicios</a>
+    <a href="#metodo">Método</a>
+    <a href="#dictamen">Dictamen</a>
+    <a href="#casos">Casos</a>
+    <a href="#preguntas">Preguntas</a>
+  </nav>
+  <a class="btn btn-p btn-sm cab-cta" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, me gustaría hablar con usted sobre un peritaje.">Hablar con el perito</a>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span></button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="cuadricula osc"></div>
+  <nav class="menu-nav" aria-label="Menú móvil">
+    <a href="#servicios" style="--i:0">Servicios</a>
+    <a href="#metodo" style="--i:1">Método</a>
+    <a href="#dictamen" style="--i:2">Dictamen</a>
+    <a href="#casos" style="--i:3">Casos</a>
+    <a href="#preguntas" style="--i:4">Preguntas</a>
+    <a href="#contacto" style="--i:5">Contacto</a>
+  </nav>
+  <a class="btn btn-cobre menu-cta" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, me gustaría hablar con usted sobre un peritaje.">Hablar con el perito</a>
+</div>
+
+<main id="top">
+
+<!-- ============ 01 · HERO ============ -->
+<section class="hero" id="inicio" aria-labelledby="h1" data-n="1">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="cuadricula hero-grid-bg" id="heroGrid"></div>
+    <i class="mancha m1"></i><i class="mancha m2"></i>
+  </div>
+  <div class="hero-in">
+    <div class="hero-txt">
+      <p class="eyebrow mono ent" style="--d:0"><i class="punto"></i>Perito valuador · Cd. Altamirano, Gro.</p>
+      <h1 id="h1">
+        <span class="linea"><span style="--i:0">Peritajes que</span></span>
+        <span class="linea"><span style="--i:1"><em>se sostienen</em></span></span>
+        <span class="linea"><span style="--i:2">ante notario,</span></span>
+        <span class="linea"><span style="--i:3">catastro y fisco.</span></span>
+      </h1>
+      <p class="sub ent" style="--d:4">Soy el Arq. Ulises Portillo Vargas, perito valuador en Ciudad Altamirano, Guerrero. Peritajes notariales, catastrales, fiscales, de compraventa y de sucesiones: dictámenes claros para decidir con certeza.</p>
+      <div class="hero-cta ent" style="--d:5">
+        <a class="btn btn-p" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, quiero mi peritaje. ¿Me puede orientar?">Quiero mi peritaje <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+        <a class="btn btn-s" href="#metodo">Ver cómo trabaja</a>
+      </div>
+    </div>
+
+    <div class="panel ent" style="--d:3" id="panel">
+      <div class="cuadricula osc" aria-hidden="true"></div>
+      <canvas id="lienzo" aria-hidden="true"></canvas>
+      <i class="hud a" aria-hidden="true"></i><i class="hud b" aria-hidden="true"></i><i class="hud c" aria-hidden="true"></i><i class="hud d" aria-hidden="true"></i>
+      <p class="leyenda mono" aria-hidden="true">Ilustración</p>
+      <div class="estados mono" aria-hidden="true">
+        <span style="--k:0">01 Levantamiento</span>
+        <span style="--k:1">02 Medición de superficie</span>
+        <span style="--k:2">03 Análisis de valor</span>
+        <span style="--k:3">04 Dictamen firmado ✓</span>
+      </div>
+      <svg class="sello" viewBox="0 0 120 120" aria-hidden="true">
+        <g class="sello-giro">
+          <circle cx="60" cy="60" r="56" fill="none" stroke="#E3A765" stroke-width="2"/>
+          <circle cx="60" cy="60" r="34" fill="none" stroke="#E3A765" stroke-width="1" stroke-dasharray="2 4"/>
+          <path id="circSello" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0" fill="none"/>
+          <text font-family="'JetBrains Mono',monospace" font-size="9.5" letter-spacing="2.2" fill="#E3A765"><textPath href="#circSello">PERITO VALUADOR · CD. ALTAMIRANO · </textPath></text>
+        </g>
+        <text x="60" y="68" text-anchor="middle" font-family="'Instrument Serif',Georgia,serif" font-weight="700" font-size="26" fill="#fff">UP</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="marquesina" aria-hidden="true">
+    <div class="marq-pista">
+      <span>Peritaje notarial ◆ Peritaje catastral ◆ Peritaje fiscal ◆ Peritaje de compraventa ◆ Peritaje de sucesiones testamentarias ◆&nbsp;</span>
+      <span>Peritaje notarial ◆ Peritaje catastral ◆ Peritaje fiscal ◆ Peritaje de compraventa ◆ Peritaje de sucesiones testamentarias ◆&nbsp;</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 · MANIFIESTO ============ -->
+<section class="manifiesto" id="manifiesto" aria-labelledby="h-manif" data-n="2">
+  <div class="cuadricula osc" aria-hidden="true"></div>
+  <div class="man-sticky">
+    <span class="man-regla" aria-hidden="true"></span>
+    <div class="man-in">
+      <p class="mono etiq etiq-osc" id="h-manif">02 — Por qué importa</p>
+      <p class="man-texto" id="manTexto" data-palabras>Un peritaje no es un trámite. Es el documento que decide si una compraventa se firma, si una herencia se reparte en paz y si el catastro y el fisco te dan la razón. Por eso cada dictamen <strong>se mide</strong>, <strong>se sustenta</strong> y <strong>se firma</strong> como si fuera el tuyo.</p>
+      <div class="man-cta" id="manCta">
+        <a class="btn btn-cobre" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, estoy listo. Quiero contarle mi caso.">Estoy listo, cuéntale mi caso</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 · SERVICIOS ============ -->
+<section class="servicios" id="servicios" aria-labelledby="h-serv" data-n="3">
+  <div class="serv-sticky">
+    <div class="serv-cab wrap">
+      <div>
+        <p class="mono etiq rv">03 — Especialidades</p>
+        <h2 id="h-serv" class="rv" style="--d:1">Cinco peritajes. <em>Un solo criterio:</em> precisión.</h2>
+      </div>
+      <p class="serv-cont mono" aria-hidden="true"><b id="servN">01</b> / 05</p>
+    </div>
+    <div class="visor" id="visor">
+      <div class="pista" id="pista" tabindex="0" role="group" aria-label="Carril de peritajes, desplázate de lado">
+        <article class="exp" data-tilt>
+          <span class="pestana mono">Exp. 01</span>
+          <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 6h18l8 8v28H12z"/><path d="M30 6v8h8"/><circle cx="25" cy="30" r="6"/><path d="M21 36l-2 7 6-3 6 3-2-7"/></svg>
+          <h3>Peritaje notarial</h3>
+          <p>El soporte técnico que tu notario necesita para escriturar con certeza.</p>
+          <ul class="chips"><li>Útil para: escriturar</li><li>Resultado: dictamen firmado</li></ul>
+          <a class="btn btn-p" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, quiero cotizar un peritaje notarial.">Cotizar este peritaje</a>
+        </article>
+        <article class="exp" data-tilt>
+          <span class="pestana mono">Exp. 02</span>
+          <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 12l12-4 12 4 12-4v28l-12 4-12-4-12 4z"/><path d="M18 8v28M30 12v28"/></svg>
+          <h3>Peritaje catastral</h3>
+          <p>Medición y descripción técnica de tu predio para registrarlo, actualizarlo o aclararlo ante catastro.</p>
+          <ul class="chips"><li>Útil para: registrar tu predio</li><li>Resultado: dictamen firmado</li></ul>
+          <a class="btn btn-p" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, quiero cotizar un peritaje catastral.">Cotizar este peritaje</a>
+        </article>
+        <article class="exp" data-tilt>
+          <span class="pestana mono">Exp. 03</span>
+          <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="6" width="28" height="36" rx="4"/><rect x="15" y="11" width="18" height="8"/><path d="M16 26h2M23 26h2M30 26h2M16 33h2M23 33h2M30 33h2"/></svg>
+          <h3>Peritaje fiscal</h3>
+          <p>Valuación sustentada para tus trámites y obligaciones fiscales sobre un inmueble.</p>
+          <ul class="chips"><li>Útil para: trámites fiscales</li><li>Resultado: dictamen firmado</li></ul>
+          <a class="btn btn-p" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, quiero cotizar un peritaje fiscal.">Cotizar este peritaje</a>
+        </article>
+        <article class="exp" data-tilt>
+          <span class="pestana mono">Exp. 04</span>
+          <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24L24 8l18 16"/><path d="M12 22v18h24V22"/><circle cx="24" cy="30" r="3"/><path d="M24 33v5"/></svg>
+          <h3>Peritaje de compraventa</h3>
+          <p>Conoce el valor real antes de comprar o vender: negocia con cifras, no con corazonadas.</p>
+          <ul class="chips"><li>Útil para: negociar con base</li><li>Resultado: dictamen firmado</li></ul>
+          <a class="btn btn-p" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, quiero cotizar un peritaje de compraventa.">Cotizar este peritaje</a>
+        </article>
+        <article class="exp" data-tilt>
+          <span class="pestana mono">Exp. 05</span>
+          <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 42V22M24 30c-6 0-10-4-10-10M24 26c6 0 10-4 10-10"/><circle cx="14" cy="18" r="4"/><circle cx="34" cy="14" r="4"/><circle cx="24" cy="14" r="4"/></svg>
+          <h3>Peritaje de sucesiones testamentarias</h3>
+          <p>El valor justo de cada bien para repartir una herencia con claridad y sin conflictos.</p>
+          <ul class="chips"><li>Útil para: repartir una herencia</li><li>Resultado: dictamen firmado</li></ul>
+          <a class="btn btn-p" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, quiero cotizar un peritaje de sucesiones testamentarias.">Cotizar este peritaje</a>
+        </article>
+      </div>
+    </div>
+    <div class="serv-barra wrap" aria-hidden="true"><i id="servBarra"></i></div>
+  </div>
+</section>
+
+<!-- ============ 04 · MÉTODO ============ -->
+<section class="metodo" id="metodo" aria-labelledby="h-met" data-n="4">
+  <div class="met-cab wrap">
+    <p class="mono etiq rv">04 — Método</p>
+    <h2 id="h-met" class="rv" style="--d:1">Así se construye <em>un dictamen.</em></h2>
+  </div>
+  <div class="met-grid wrap">
+    <div class="met-plano" aria-hidden="true">
+      <svg viewBox="0 0 400 400" id="plano" role="img" aria-label="Plano que se dibuja paso a paso">
+        <rect x="4" y="4" width="392" height="392" rx="18" fill="none" stroke="currentColor" stroke-opacity=".18"/>
+        <g data-paso="1" class="capa on1">
+          <polygon class="dib" pathLength="1" points="70,120 330,105 345,300 60,310" fill="none" stroke="#1D4E89" stroke-width="2.5" stroke-linejoin="round"/>
+          <path class="dib" pathLength="1" d="M110 28h120a14 14 0 0 1 14 14v22a14 14 0 0 1-14 14h-70l-24 18v-18h-26a14 14 0 0 1-14-14V42a14 14 0 0 1 14-14z" fill="none" stroke="#B8793A" stroke-width="2.5"/>
+          <circle class="pt" cx="148" cy="53" r="3.5" fill="#B8793A"/><circle class="pt" cx="170" cy="53" r="3.5" fill="#B8793A"/><circle class="pt" cx="192" cy="53" r="3.5" fill="#B8793A"/>
+        </g>
+        <g data-paso="2" class="capa">
+          <path class="dib" pathLength="1" d="M110 120V308M190 114V306M270 108V304M64 190H338M62 250H342" fill="none" stroke="#1D4E89" stroke-opacity=".35" stroke-width="1" stroke-dasharray="none"/>
+          <circle class="moj" cx="70" cy="120" r="9" fill="none" stroke="#B8793A" stroke-width="2.5"/>
+          <circle class="moj" cx="330" cy="105" r="9" fill="none" stroke="#B8793A" stroke-width="2.5"/>
+          <circle class="moj" cx="345" cy="300" r="9" fill="none" stroke="#B8793A" stroke-width="2.5"/>
+          <circle class="moj" cx="60" cy="310" r="9" fill="none" stroke="#B8793A" stroke-width="2.5"/>
+        </g>
+        <g data-paso="3" class="capa">
+          <path class="dib" pathLength="1" d="M60 345H345M60 337v16M345 337v16M28 120V310M20 120h16M20 310h16" fill="none" stroke="#B8793A" stroke-width="2"/>
+          <path class="dib" pathLength="1" d="M72 345l12-6v12zM333 345l-12-6v12z" fill="#B8793A" stroke="#B8793A"/>
+          <text x="202" y="366" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="11" fill="#8A5622" letter-spacing="2">LINDERO · LINDERO</text>
+        </g>
+        <g data-paso="4" class="capa">
+          <rect class="dib" pathLength="1" x="100" y="230" width="28" height="60" fill="none" stroke="#1D4E89" stroke-width="2.5"/>
+          <rect class="dib" pathLength="1" x="146" y="196" width="28" height="94" fill="none" stroke="#1D4E89" stroke-width="2.5"/>
+          <rect class="dib" pathLength="1" x="192" y="214" width="28" height="76" fill="none" stroke="#1D4E89" stroke-width="2.5"/>
+          <rect class="dib" pathLength="1" x="238" y="168" width="28" height="122" fill="#B8793A" fill-opacity=".25" stroke="#B8793A" stroke-width="2.5"/>
+          <path class="dib" pathLength="1" d="M262 78a42 42 0 0 1 84 0" fill="none" stroke="#1D4E89" stroke-width="3"/>
+          <g class="aguja"><path d="M304 78L330 62" stroke="#B8793A" stroke-width="3" stroke-linecap="round"/></g>
+          <circle cx="304" cy="78" r="4" fill="#B8793A"/>
+        </g>
+        <g data-paso="5" class="capa">
+          <rect class="dib" pathLength="1" x="110" y="120" width="180" height="220" rx="6" fill="#FFFFFF" stroke="#10243F" stroke-width="2.5"/>
+          <path class="dib" pathLength="1" d="M135 155h130M135 178h130M135 201h90" fill="none" stroke="#10243F" stroke-opacity=".5" stroke-width="2"/>
+          <path class="dib firma-t" pathLength="1" d="M135 300c10-24 18-24 22-4s10 18 20-8 14-16 24 4 20-4 32-16" fill="none" stroke="#1D4E89" stroke-width="3" stroke-linecap="round"/>
+          <g class="sello-p"><circle cx="262" cy="292" r="24" fill="none" stroke="#B8793A" stroke-width="3"/><circle cx="262" cy="292" r="17" fill="none" stroke="#B8793A" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M254 292l6 6 11-13" fill="none" stroke="#B8793A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+        </g>
+      </svg>
+    </div>
+    <ol class="pasos">
+      <li class="paso" data-paso="1"><div class="rv"><p class="mono paso-n">Paso 01</p><h3>Escuchamos tu caso</h3><p>Cuéntale por WhatsApp qué inmueble tienes y para qué necesitas el peritaje.</p></div></li>
+      <li class="paso" data-paso="2"><div class="rv"><p class="mono paso-n">Paso 02</p><h3>Inspección del inmueble</h3><p>Se revisa el predio y se identifican sus linderos y características.</p></div></li>
+      <li class="paso" data-paso="3"><div class="rv"><p class="mono paso-n">Paso 03</p><h3>Medición y levantamiento</h3><p>Se miden superficies y se documenta cada dato.</p></div></li>
+      <li class="paso" data-paso="4"><div class="rv"><p class="mono paso-n">Paso 04</p><h3>Análisis y valuación</h3><p>Se compara, se calcula y se sustenta el valor.</p></div></li>
+      <li class="paso" data-paso="5"><div class="rv"><p class="mono paso-n">Paso 05</p><h3>Dictamen firmado</h3><p>Recibes un documento claro, listo para presentarse.</p>
+        <a class="btn btn-p" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, quiero empezar con mi caso.">Empecemos con mi caso</a></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ 05 · FOTO QUE SE ABRE ============ -->
+<section class="valor" id="valor" aria-labelledby="h-val" data-n="5">
+  <div class="val-sticky">
+    <div class="marco" id="marco">
+      <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=2000&auto=format&fit=crop" width="2000" height="1333" alt="Casa moderna de una planta con terraza y alberca bajo cielo azul" onerror="this.style.display='none'">
+      <div class="val-velo" aria-hidden="true"></div>
+    </div>
+    <div class="val-pre" id="valPre" aria-hidden="true">
+      <p class="mono etiq">05 — Valor</p>
+      <span class="flecha"><svg viewBox="0 0 24 40" width="22" height="36"><rect x="2" y="2" width="20" height="36" rx="10" fill="none" stroke="currentColor" stroke-width="2"/><circle class="rueda" cx="12" cy="12" r="3" fill="currentColor"/></svg></span>
+    </div>
+    <div class="val-txt" id="valTxt">
+      <h2 id="h-val">Lo que se mide,<br><em>se puede defender.</em></h2>
+    </div>
+    <ul class="pines" id="pines" aria-hidden="true">
+      <li class="pin" style="--px:22%;--py:34%"><i></i><span class="mono">Superficie</span></li>
+      <li class="pin" style="--px:68%;--py:46%"><i></i><span class="mono">Linderos</span></li>
+      <li class="pin" style="--px:44%;--py:62%"><i></i><span class="mono">Valor</span></li>
+    </ul>
+    <div class="val-cta" id="valCta">
+      <a class="btn btn-cobre" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, estoy listo para dar el primer paso con mi peritaje.">Estoy listo para dar el primer paso</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 · EL DICTAMEN POR DENTRO ============ -->
+<section class="dictamen" id="dictamen" aria-labelledby="h-dic" data-n="6">
+  <div class="cuadricula osc" aria-hidden="true"></div>
+  <div class="dic-sticky">
+    <div class="dic-txt">
+      <p class="mono etiq etiq-osc">06 — Lo que recibes</p>
+      <h2 id="h-dic">Un documento que <em>se entiende</em> y se sostiene.</h2>
+      <p class="dic-p">Cada peritaje se entrega como un dictamen ordenado: del inmueble a la conclusión, con firma.</p>
+      <p class="mono nota">Estructura ilustrativa</p>
+      <a class="btn btn-cobre" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, quiero un dictamen así para mi inmueble.">Quiero un dictamen así</a>
+    </div>
+    <div class="dic-escena" aria-hidden="true">
+      <div class="escena">
+        <div class="pila" id="pila">
+          <div class="hoja" style="--i:0"><span class="mono">01</span>
+            <svg viewBox="0 0 200 240"><polygon points="30,60 170,50 180,150 24,160" fill="none" stroke="#1D4E89" stroke-width="3"/><circle cx="30" cy="60" r="5" fill="#B8793A"/><circle cx="170" cy="50" r="5" fill="#B8793A"/><circle cx="180" cy="150" r="5" fill="#B8793A"/><circle cx="24" cy="160" r="5" fill="#B8793A"/><path d="M30 190h140M30 206h100" stroke="#10243F" stroke-opacity=".3" stroke-width="3"/></svg></div>
+          <div class="hoja" style="--i:1"><span class="mono">02</span>
+            <svg viewBox="0 0 200 240"><path d="M30 70h140M30 62v16M170 62v16M24 50v100M16 50h16M16 150h16" fill="none" stroke="#B8793A" stroke-width="2.5"/><rect x="50" y="90" width="100" height="60" fill="none" stroke="#1D4E89" stroke-width="3"/><path d="M30 190h140M30 206h120" stroke="#10243F" stroke-opacity=".3" stroke-width="3"/></svg></div>
+          <div class="hoja" style="--i:2"><span class="mono">03</span>
+            <svg viewBox="0 0 200 240"><rect x="36" y="110" width="26" height="50" fill="none" stroke="#1D4E89" stroke-width="3"/><rect x="76" y="80" width="26" height="80" fill="none" stroke="#1D4E89" stroke-width="3"/><rect x="116" y="96" width="26" height="64" fill="none" stroke="#1D4E89" stroke-width="3"/><rect x="156" y="64" width="26" height="96" fill="#B8793A" fill-opacity=".3" stroke="#B8793A" stroke-width="3"/><path d="M30 190h140M30 206h100" stroke="#10243F" stroke-opacity=".3" stroke-width="3"/></svg></div>
+          <div class="hoja" style="--i:3"><span class="mono">04</span>
+            <svg viewBox="0 0 200 240"><rect x="30" y="60" width="140" height="22" rx="4" fill="#10243F"/><rect x="30" y="94" width="110" height="14" rx="4" fill="#10243F" fill-opacity=".35"/><rect x="30" y="120" width="124" height="14" rx="4" fill="#10243F" fill-opacity=".35"/><rect x="30" y="156" width="80" height="22" rx="4" fill="#B8793A"/><path d="M30 200h140" stroke="#10243F" stroke-opacity=".3" stroke-width="3"/></svg></div>
+          <div class="hoja" style="--i:4"><span class="mono">05</span>
+            <svg viewBox="0 0 200 240"><path d="M30 60h140M30 80h140M30 100h90" stroke="#10243F" stroke-opacity=".3" stroke-width="3"/><path d="M30 190c10-26 18-26 22-4s10 20 20-8 14-18 24 4 20-4 32-18" fill="none" stroke="#1D4E89" stroke-width="3.5" stroke-linecap="round"/><circle cx="150" cy="180" r="24" fill="none" stroke="#B8793A" stroke-width="3"/><circle cx="150" cy="180" r="17" fill="none" stroke="#B8793A" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M142 180l6 6 11-13" fill="none" stroke="#B8793A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </div>
+      </div>
+      <ul class="etiquetas" id="etiquetas">
+        <li style="--k:0"><i></i><span class="mono">01</span> Identificación del inmueble</li>
+        <li style="--k:1"><i></i><span class="mono">02</span> Descripción y mediciones</li>
+        <li style="--k:2"><i></i><span class="mono">03</span> Análisis y método de valuación</li>
+        <li style="--k:3"><i></i><span class="mono">04</span> Conclusión de valor</li>
+        <li style="--k:4"><i></i><span class="mono">05</span> Firma y sello</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 · SIN / CON DICTAMEN ============ -->
+<section class="comparador sec" id="comparador" aria-labelledby="h-comp" data-n="7">
+  <div class="wrap">
+    <p class="mono etiq rv">07 — La diferencia</p>
+    <h2 id="h-comp" class="rv" style="--d:1">Con peritaje, <em>decides tranquilo.</em></h2>
+    <div class="comp rv" id="comp" style="--d:2">
+      <div class="capa-sin">
+        <p class="mono capa-t">Sin sustento técnico</p>
+        <svg class="torcido" viewBox="0 0 300 120" aria-hidden="true"><path d="M10 100L60 30 90 70 130 20 170 90 210 40 290 100" fill="none" stroke="#52607A" stroke-opacity=".6" stroke-width="2" stroke-dasharray="6 5"/></svg>
+        <ul class="tarjs">
+          <li><i class="x" aria-hidden="true">✕</i>Precio a ojo</li>
+          <li><i class="x" aria-hidden="true">✕</i>Discusiones entre herederos</li>
+          <li><i class="x" aria-hidden="true">✕</i>Trámite detenido por falta de soporte</li>
+        </ul>
+      </div>
+      <div class="capa-con" id="capaCon">
+        <p class="mono capa-t">Con dictamen</p>
+        <svg class="limpio" viewBox="0 0 300 120" aria-hidden="true"><path d="M10 100H290M10 100V20M60 100V70M120 100V50M180 100V40M240 100V30" fill="none" stroke="#7FB2F0" stroke-width="2"/><path d="M10 90L120 55 240 32 290 24" fill="none" stroke="#E3A765" stroke-width="3" stroke-linecap="round"/></svg>
+        <ul class="tarjs">
+          <li><i class="ok" aria-hidden="true">✓</i>Valor sustentado</li>
+          <li><i class="ok" aria-hidden="true">✓</i>Acuerdos con base técnica</li>
+          <li><i class="ok" aria-hidden="true">✓</i>Documento listo para presentar</li>
+        </ul>
+      </div>
+      <div class="asa" id="asa" aria-hidden="true"><span>‹ ›</span></div>
+      <input class="rango" id="rango" type="range" min="0" max="100" value="50" step="1" aria-label="Comparar sin y con dictamen">
+    </div>
+    <p class="comp-cta rv"><a class="btn btn-p" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, quiero decidir con respaldo técnico. ¿Me ayuda con un peritaje?">Quiero decidir con respaldo</a></p>
+  </div>
+</section>
+
+<!-- ============ 08 · TU SITUACIÓN ============ -->
+<section class="casos sec" id="casos" aria-labelledby="h-casos" data-n="8">
+  <div class="wrap">
+    <p class="mono etiq rv">08 — Tu situación</p>
+    <h2 id="h-casos" class="rv" style="--d:1">¿Cuál es <em>tu caso?</em></h2>
+    <div class="casos-grid" id="casosGrid">
+      <div class="tabs" role="tablist" aria-label="Elige tu situación" aria-orientation="vertical">
+        <button class="tab on" role="tab" id="tab1" aria-selected="true" aria-controls="p1" type="button"><svg class="anillo" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" pathLength="1"/></svg><span>Voy a comprar o vender</span></button>
+        <button class="tab" role="tab" id="tab2" aria-selected="false" aria-controls="p2" tabindex="-1" type="button"><svg class="anillo" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" pathLength="1"/></svg><span>Heredamos un inmueble</span></button>
+        <button class="tab" role="tab" id="tab3" aria-selected="false" aria-controls="p3" tabindex="-1" type="button"><svg class="anillo" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" pathLength="1"/></svg><span>Mi notario me lo pidió</span></button>
+        <button class="tab" role="tab" id="tab4" aria-selected="false" aria-controls="p4" tabindex="-1" type="button"><svg class="anillo" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" pathLength="1"/></svg><span>Catastro me lo solicita</span></button>
+        <button class="tab" role="tab" id="tab5" aria-selected="false" aria-controls="p5" tabindex="-1" type="button"><svg class="anillo" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" pathLength="1"/></svg><span>Es para un trámite fiscal</span></button>
+      </div>
+      <div class="paneles">
+        <div class="panel-caso on" role="tabpanel" id="p1" aria-labelledby="tab1">
+          <div class="pc-img"><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1400&auto=format&fit=crop" width="1400" height="933" loading="lazy" alt="Casa en miniatura con llaves sobre una mesa, símbolo de compraventa" onerror="this.style.display='none'"></div>
+          <div class="pc-txt"><h3>Compraventa con cifras, no con corazonadas</h3><p>Fija un valor que respalde la negociación y evita discusiones de precio.</p><p class="rec mono">Peritaje recomendado: de compraventa</p>
+            <a class="btn btn-p" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, voy a comprar o vender un inmueble y necesito un peritaje de compraventa.">Resolver mi caso ahora</a></div>
+        </div>
+        <div class="panel-caso" role="tabpanel" id="p2" aria-labelledby="tab2">
+          <div class="pc-img"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=1400&auto=format&fit=crop" width="1400" height="933" loading="lazy" alt="Manos firmando documentos sobre un escritorio" onerror="this.style.display='none'"></div>
+          <div class="pc-txt"><h3>Una herencia en paz empieza con un valor justo</h3><p>Un valor técnico para repartir con claridad.</p><p class="rec mono">Peritaje recomendado: de sucesiones testamentarias</p>
+            <a class="btn btn-p" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, heredamos un inmueble y necesito un peritaje de sucesión testamentaria.">Resolver mi caso ahora</a></div>
+        </div>
+        <div class="panel-caso" role="tabpanel" id="p3" aria-labelledby="tab3">
+          <div class="pc-img"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1400&auto=format&fit=crop" width="1400" height="933" loading="lazy" alt="Planos y computadoras sobre una mesa de trabajo técnico" onerror="this.style.display='none'"></div>
+          <div class="pc-txt"><h3>Lo que tu notario necesita para escriturar</h3><p>El soporte técnico que pide tu notario, en un documento claro y firmado.</p><p class="rec mono">Peritaje recomendado: notarial</p>
+            <a class="btn btn-p" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, mi notario me pidió un peritaje notarial.">Resolver mi caso ahora</a></div>
+        </div>
+        <div class="panel-caso" role="tabpanel" id="p4" aria-labelledby="tab4">
+          <div class="pc-img"><img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1400&auto=format&fit=crop" width="1400" height="933" loading="lazy" alt="Terreno en obra con estructura de construcción" onerror="this.style.display='none'"></div>
+          <div class="pc-txt"><h3>Tu predio, medido y descrito para catastro</h3><p>Medición y descripción técnica para registrar, actualizar o aclarar tu predio.</p><p class="rec mono">Peritaje recomendado: catastral</p>
+            <a class="btn btn-p" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, catastro me solicita un peritaje catastral.">Resolver mi caso ahora</a></div>
+        </div>
+        <div class="panel-caso" role="tabpanel" id="p5" aria-labelledby="tab5">
+          <div class="pc-img"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1400&auto=format&fit=crop" width="1400" height="933" loading="lazy" alt="Documentos fiscales y calculadora sobre un escritorio" onerror="this.style.display='none'"></div>
+          <div class="pc-txt"><h3>Valor sustentado para tu trámite fiscal</h3><p>Una valuación con método para cumplir tus obligaciones fiscales sobre un inmueble.</p><p class="rec mono">Peritaje recomendado: fiscal</p>
+            <a class="btn btn-p" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, necesito un peritaje fiscal para un trámite.">Resolver mi caso ahora</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 09 · POR QUÉ ELEGIRLO ============ -->
+<section class="porque sec" id="por-que" aria-labelledby="h-por" data-n="9">
+  <div class="wrap">
+    <p class="mono etiq rv">09 — Ventajas</p>
+    <h2 id="h-por" class="rv" style="--d:1">Rigor de arquitecto. <em>Trato de persona.</em></h2>
+    <div class="bento">
+      <article class="tesela t1 rv" style="--d:0">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1400&auto=format&fit=crop" width="1400" height="933" loading="lazy" alt="Arquitecto dibujando un plano sobre la mesa de trabajo" onerror="this.style.display='none'">
+        <div class="t1-velo" aria-hidden="true"></div>
+        <div class="t-in"><h3>Ojo de arquitecto</h3><p>Entiende estructura, superficie y uso del inmueble antes de ponerle valor.</p></div>
+      </article>
+      <article class="tesela t2 rv" style="--d:1">
+        <div class="tubo" aria-hidden="true"><i class="burbuja"></i><b></b></div>
+        <div class="t-in"><h3>Precisión</h3><p>Cada medida, a nivel.</p></div>
+      </article>
+      <article class="tesela t3 rv" style="--d:2">
+        <p class="cinco" aria-hidden="true">5</p>
+        <div class="puntos" aria-hidden="true"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i></div>
+        <div class="t-in"><h3>5 peritajes, un solo lugar</h3></div>
+      </article>
+      <article class="tesela t4 rv" style="--d:1">
+        <div class="chat" aria-hidden="true"><span class="burb"><i></i><i></i><i></i></span></div>
+        <div class="t-in"><h3>Trato directo</h3><p>Hablas con tu perito por WhatsApp.</p></div>
+      </article>
+      <article class="tesela t5 rv" style="--d:2">
+        <div class="reglaa" aria-hidden="true"></div>
+        <div class="t-in"><h3>Dictamen claro</h3><p>Sin tecnicismos innecesarios.</p></div>
+      </article>
+      <article class="tesela t6 rv" style="--d:3">
+        <svg class="brujula" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="50" cy="50" r="36" fill="none" stroke="currentColor" stroke-opacity=".4" stroke-dasharray="2 5"/><g class="aguja-b"><path d="M50 14l7 36H43z" fill="#E3A765"/><path d="M50 86l-7-36h14z" fill="currentColor" fill-opacity=".5"/></g><circle cx="50" cy="50" r="4" fill="#fff"/></svg>
+        <div class="t-in"><h3>En tu ciudad</h3><p>Despacho en Ciudad Altamirano, Guerrero.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10 · PREGUNTAS ============ -->
+<section class="faq sec" id="preguntas" aria-labelledby="h-faq" data-n="10">
+  <div class="wrap faq-wrap">
+    <div class="faq-cab">
+      <p class="mono etiq rv">10 — Preguntas</p>
+      <h2 id="h-faq" class="rv" style="--d:1">Lo que casi todos <em>preguntan.</em></h2>
+      <p class="rv" style="--d:2"><a class="btn btn-s" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, aún tengo una duda sobre los peritajes.">Aún tengo una duda, escríbele</a></p>
+    </div>
+    <div class="acordeon rv" id="acordeon" style="--d:1">
+      <div class="q on"><h3><button type="button" aria-expanded="true" aria-controls="r1" id="b1"><span>¿Qué es un peritaje valuatorio?</span><i class="mas" aria-hidden="true"></i></button></h3><div class="r" id="r1" role="region" aria-labelledby="b1"><div><p>Es un estudio técnico, hecho por un perito, que determina el valor de un inmueble con método, mediciones y sustento, y que se entrega como un dictamen firmado.</p></div></div></div>
+      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r2" id="b2"><span>¿Para qué sirve un peritaje notarial, catastral o fiscal?</span><i class="mas" aria-hidden="true"></i></button></h3><div class="r" id="r2" role="region" aria-labelledby="b2"><div><p>El notarial respalda técnicamente una escrituración; el catastral describe y mide el predio para registrarlo, actualizarlo o aclararlo ante catastro; el fiscal sustenta el valor del inmueble para trámites y obligaciones fiscales.</p></div></div></div>
+      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r3" id="b3"><span>¿Qué necesito para solicitarlo?</span><i class="mas" aria-hidden="true"></i></button></h3><div class="r" id="r3" role="region" aria-labelledby="b3"><div><p>Basta con decir dónde está el inmueble, para qué lo usas y para qué trámite necesitas el peritaje. El perito te dirá qué documentos adicionales requiere.</p></div></div></div>
+      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r4" id="b4"><span>¿Cuánto cuesta?</span><i class="mas" aria-hidden="true"></i></button></h3><div class="r" id="r4" role="region" aria-labelledby="b4"><div><p>Depende del inmueble y del tipo de peritaje: escríbele por WhatsApp y te cotiza.</p></div></div></div>
+      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r5" id="b5"><span>¿Dónde está el despacho?</span><i class="mas" aria-hidden="true"></i></button></h3><div class="r" id="r5" role="region" aria-labelledby="b5"><div><p>En J. L. Lugo 206, Col. Centro Poniente, Ciudad Altamirano, Guerrero.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 11 · CONTACTO ============ -->
+<section class="contacto" id="contacto" aria-labelledby="h-con" data-n="11">
+  <div class="con-fondo" aria-hidden="true"><img id="conImg" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1800&auto=format&fit=crop" width="1800" height="1200" loading="lazy" alt="" onerror="this.style.display='none'"></div>
+  <div class="cuadricula osc" aria-hidden="true"></div>
+  <div class="wrap con-in">
+    <div class="con-cab">
+      <p class="mono etiq etiq-osc rv">11 — Empecemos</p>
+      <h2 id="h-con" class="rv" style="--d:1">Tu caso merece un <em>dictamen firmado.</em></h2>
+    </div>
+    <div class="con-grid">
+      <aside class="ubic rv" style="--d:1" aria-label="Ubicación del despacho">
+        <svg class="radar" viewBox="0 0 300 220" aria-hidden="true">
+          <path d="M0 150C60 140 90 100 150 110S260 70 300 60M40 220C60 160 110 150 140 110M180 220C170 170 210 140 230 100M0 60L120 90M200 0L170 105" fill="none" stroke="#7FB2F0" stroke-opacity=".35" stroke-width="1.5"/>
+          <circle class="onda" cx="150" cy="110" r="60" fill="none" stroke="#E3A765" stroke-width="1.5"/>
+          <circle class="onda" cx="150" cy="110" r="60" fill="none" stroke="#E3A765" stroke-width="1.5" style="--k:1"/>
+          <circle class="onda" cx="150" cy="110" r="60" fill="none" stroke="#E3A765" stroke-width="1.5" style="--k:2"/>
+          <path d="M150 124c-9-14-14-21-14-28a14 14 0 0 1 28 0c0 7-5 14-14 28z" fill="#B8793A" stroke="#fff" stroke-width="2"/><circle cx="150" cy="96" r="5" fill="#fff"/>
+        </svg>
+        <address>
+          <p class="mono etiq-osc">Despacho</p>
+          <p class="dir">J. L. Lugo 206, Col. Centro Poniente,<br>Ciudad Altamirano, Guerrero</p>
+          <p class="mono etiq-osc">Cel. / WhatsApp</p>
+          <p class="tel"><a href="tel:+527671106833">767 110 6833</a></p>
+        </address>
+        <a class="btn btn-cobre" href="https://www.google.com/maps/search/?api=1&query=J.+L.+Lugo+206+Centro+Poniente+Ciudad+Altamirano+Guerrero" target="_blank" rel="noopener">Cómo llegar</a>
+      </aside>
+
+      <form class="hoja-form rv" style="--d:2" id="form" novalidate aria-label="Solicitud de peritaje por WhatsApp">
+        <i class="rg a" aria-hidden="true"></i><i class="rg b" aria-hidden="true"></i><i class="rg c" aria-hidden="true"></i><i class="rg d" aria-hidden="true"></i>
+        <p class="mono form-t">Hoja de solicitud</p>
+        <div class="campo"><input id="f-nombre" name="nombre" type="text" placeholder=" " autocomplete="name" required><label for="f-nombre">Tu nombre</label><small class="err" id="e-nombre"></small></div>
+        <div class="campo"><select id="f-tipo" name="tipo" required>
+          <option value="Notarial">Peritaje notarial</option>
+          <option value="Catastral">Peritaje catastral</option>
+          <option value="Fiscal">Peritaje fiscal</option>
+          <option value="De compraventa">Peritaje de compraventa</option>
+          <option value="De sucesiones testamentarias">Peritaje de sucesiones testamentarias</option>
+          <option value="Aún no lo sé" selected>Aún no lo sé</option>
+        </select><label for="f-tipo">Tipo de peritaje</label></div>
+        <div class="campo"><input id="f-ubic" name="ubicacion" type="text" placeholder=" " autocomplete="off"><label for="f-ubic">Ubicación del inmueble</label></div>
+        <div class="campo"><textarea id="f-msg" name="mensaje" rows="3" placeholder=" "></textarea><label for="f-msg">Mensaje breve</label></div>
+        <button class="btn btn-cobre btn-full" id="enviar" type="submit">Enviar mi solicitud por WhatsApp</button>
+        <p class="form-nota">Se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+      </form>
+    </div>
+    <svg class="firma rv" viewBox="0 0 300 80" aria-hidden="true"><path pathLength="1" d="M10 54c14-34 26-38 30-16s8 26 22-6 18-26 32 2 24-10 40-24c6-6 10 4 4 14s20 6 34-8 26-12 40 4 30-6 50-14" fill="none" stroke="#E3A765" stroke-width="3" stroke-linecap="round"/></svg>
+  </div>
+</section>
+</main>
+
+<!-- ============ 12 · PIE ============ -->
+<footer class="pie" id="pie" data-n="12">
+  <div class="cuadricula osc" aria-hidden="true"></div>
+  <div class="wrap pie-in">
+    <div class="pie-top">
+      <div class="pie-marca">
+        <img src="assets/logo-claro.svg" width="56" height="56" alt="Monograma UP del Arq. Ulises Portillo Vargas" loading="lazy">
+        <p class="pie-nom">Arq. Ulises Portillo Vargas</p>
+        <p class="mono etiq-osc">Perito valuador</p>
+      </div>
+      <address class="pie-dir">
+        <p>J. L. Lugo 206, Col. Centro Poniente,<br>Ciudad Altamirano, Guerrero</p>
+        <p><a href="tel:+527671106833">767 110 6833</a></p>
+      </address>
+      <nav class="pie-nav" aria-label="Pie de página">
+        <a href="#servicios">Servicios</a><a href="#metodo">Método</a><a href="#dictamen">Dictamen</a><a href="#casos">Casos</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a>
+      </nav>
+      <a class="btn btn-cobre" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, me gustaría hacer una consulta sobre un peritaje.">Escribir al 767 110 6833</a>
+    </div>
+    <p class="gigante" id="gigante" aria-hidden="true">Portillo<br>Vargas</p>
+    <p class="legal mono">© 2026 Arq. Ulises Portillo Vargas · Perito valuador · Ciudad Altamirano, Guerrero</p>
+  </div>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<a class="wa-flot" id="waFlot" href="https://wa.me/527671106833" data-wa="Hola Arq. Ulises, me gustaría pedir informes sobre un peritaje." aria-label="Escribir por WhatsApp al perito">
+  <span class="wa-eti" aria-hidden="true">¿Hablamos?</span>
+  <span class="wa-btn"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.700 8.700 0 0 1-4.300-3.800c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.700 3.700 0 0 0-1.100 2.700 6.400 6.400 0 0 0 1.300 3.400 14.600 14.600 0 0 0 5.600 4.900c2.100.9 2.900 1 3.900.8a3.300 3.300 0 0 0 2.200-1.500 2.700 2.700 0 0 0 .2-1.500c-.1-.1-.3-.2-.6-.4z"/></svg></span>
+</a>
+
+<script src="script.js" defer></script>
+</body>
+</html>

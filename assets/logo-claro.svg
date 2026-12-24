@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Monograma UP, Arq. Ulises Portillo Vargas">
+  <g fill="none" stroke="#E3A765" stroke-width="3" stroke-linecap="square">
+    <path d="M6 18V6h12"/><path d="M46 6h12v12"/><path d="M58 46v12H46"/><path d="M18 58H6V46"/>
+  </g>
+  <text x="32" y="42" text-anchor="middle" font-family="'Instrument Serif',Georgia,'Times New Roman',serif" font-weight="700" font-size="25" fill="#FFFFFF">UP</text>
+  <path d="M41 15h7v7z" fill="#E3A765"/>
+</svg>
